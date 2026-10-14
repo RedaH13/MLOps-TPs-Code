@@ -1,0 +1,37 @@
+artifact_path: file:///C:/Users/Dell/Desktop/Studies/MLOps/tp-mlops/mlartifacts/3/models/m-c2e354f62f5a4c29bf1df39867fe7a0f/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.11.0
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+is_signature_from_type_hint: false
+mlflow_version: 3.16.1
+model_id: m-c2e354f62f5a4c29bf1df39867fe7a0f
+model_size_bytes: 6736061
+model_uuid: m-c2e354f62f5a4c29bf1df39867fe7a0f
+prompts: null
+run_id: df3a74bfcd5d4d2eb4093334b39f8bdc
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "montant", "required": true}, {"type": "long",
+    "name": "anciennete", "required": true}, {"type": "long", "name": "freq_24h",
+    "required": true}, {"type": "long", "name": "nuit", "required": true}]'
+  outputs: '[{"type": "long", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-10-13 22:25:46.477987'

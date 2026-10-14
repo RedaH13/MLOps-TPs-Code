@@ -1,0 +1,24 @@
+artifact_path: file:///C:/Users/Dell/Desktop/Studies/MLOps/tp-mlops/mlartifacts/2/models/m-00c831e6c4fb46c3acd9e526bf95b9cb/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.11.0
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.16.1
+model_id: m-00c831e6c4fb46c3acd9e526bf95b9cb
+model_size_bytes: 13067131
+model_uuid: m-00c831e6c4fb46c3acd9e526bf95b9cb
+prompts: null
+run_id: 71d2f6cfe3df42d9b049abaace604582
+utc_time_created: '2026-10-07 14:42:51.388766'
