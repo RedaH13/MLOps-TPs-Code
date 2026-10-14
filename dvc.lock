@@ -1,0 +1,22 @@
+schema: '2.0'
+stages:
+  preparer:
+    cmd: python src/preparer.py
+    deps:
+    - path: data/transactions.csv
+      hash: md5
+      md5: cf9f6f86c141e7df32c61715c493483f
+      size: 85902
+    - path: src/preparer.py
+      hash: md5
+      md5: 269fc111399b08299f3cf78ad1611b35
+      size: 496
+    params:
+      params.yaml:
+        preparation.test_size: 0.25
+    outs:
+    - path: data/prepare
+      hash: md5
+      md5: b524f0ee356152afffac553fc5cd6f4e.dir
+      size: 85943
+      nfiles: 2
